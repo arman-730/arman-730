@@ -1,5 +1,5 @@
-# Cloned bot: Cloned bot: Cloned bot: BD_MONEY10_BOT - chat bot
-It is repository for chat bot: [@Cloned bot: Cloned bot: Cloned bot: BD_MONEY10_BOT](https://t.me/Cloned bot: Cloned bot: Cloned bot: BD_MONEY10_BOT)
+# Cloned bot: SocialLike_Bot - chat bot
+It is repository for chat bot: [@Cloned bot: SocialLike_Bot](https://t.me/Cloned bot: SocialLike_Bot)
 
 ## What it is?
 This repository can be imported to [Bots.Business](https://bots.business) as a worked chat bot.
